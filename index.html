@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c1521"><title>问月 | 中国载人登月 · 沉浸式科普体验</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="shell">
+<header class="mast"><div class="brand"><div class="patch" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="25" cy="25" r="16" stroke="#b1c5cf"/><path d="M5 35Q21 6 43 14Q32 12 19 31" stroke="#eeb774" stroke-width="1.6"/><path d="M18 34L29 14L34 36L27 29Z" fill="#e3ebee"/><circle cx="38" cy="10" r="2" fill="#f3bd7a"/></svg></div><div><div class="eyebrow">DEEP SPACE / MISSION 2030</div><h1>问月 · 中国载人登月</h1><div class="sub">逐梦深空 · 第一人称科普任务体验</div></div></div>
+<div class="top-actions"><div class="progress-meta"><span id="progressText">0 / 81 项操作</span><div class="progressbar"><span id="progressBar"></span></div></div><button id="modeBtn" aria-pressed="false">◉ 观景模式</button><button id="soundBtn" aria-pressed="false">声音：关闭</button><button id="logBtn">任务日志</button><button id="helpBtn">体验说明</button></div></header>
+<nav class="groups" id="groups" aria-label="任务章节"></nav>
+<main class="layout">
+<section class="visual"><div class="stage-head"><div><div id="stageNo" class="eyebrow"></div><h2 id="stageTitle"></h2></div><div class="time mono" id="stageTime"></div></div>
+<div class="view" id="view"><canvas id="scene" width="1200" height="690" aria-label="第一人称模拟场景，可使用方向键或拖动观察"></canvas><div class="hud"><div><span class="rec">POV LIVE</span><br><span id="hudPhase"></span></div><div style="text-align:right"><span id="hudClock">MISSION TIME</span><br><span id="hudStatus">SYSTEM / STANDBY</span></div></div><div class="crosshair" aria-hidden="true"></div><div class="view-watermark" aria-hidden="true">深空探索 // WENYUE</div><div id="hotspots"></div><div class="view-bottom"><span>拖动观察 / ← → 方向键</span><button id="centerView">视野归中</button><button id="fullBtn">⛶ 全屏</button></div></div>
+<div class="radio"><div class="signal"><i></i>COMMS</div><p id="radioText" aria-live="polite"></p></div>
+<div class="flightstrip"><div class="routehead"><div><span class="eyebrow">TRAJECTORY / 地月航迹</span><div id="routeText">任务准备</div></div><span id="stepCount" class="mono"></span></div><canvas id="route" width="700" height="113" aria-label="当前任务地月航迹示意"></canvas><div class="telemetry" id="telemetry"></div></div>
+<div class="timeline" id="timeline" aria-label="27个任务场景"></div><div class="legend"><span>01–27 · 已解锁场景可回看</span><span>示意任务时序 · 非实际飞行时间</span></div>
+</section>
+<aside class="console"><div class="console-head"><div class="panel-label">PROCEDURE / 任务控制台</div><h3 id="consoleTitle">操作检查表</h3><p id="description"></p></div><div class="task-list" id="taskList"></div><div class="fact"><b>◈ 科学观察</b><div id="factText"></div></div><div class="nav"><button id="prevBtn">← 上一场景</button><button id="nextBtn" class="primary">下一场景 →</button></div></aside>
+</main>
+<footer class="foot"><div>非官方科普作品 · 面向2030年前首次登月目标 · 依据公开初步方案 · 画面、航天器内部与操作为教学艺术示意。<br>参考资料：<a href="https://www.cnsa.gov.cn/n6758823/n6758838/c10078852/content.html" target="_blank" rel="noopener">国家航天局：登月方案</a><a href="https://www.cmse.gov.cn/xwzx/202508/t20250807_56817.html" target="_blank" rel="noopener">中国载人航天：揽月</a><a href="https://www.cmse.gov.cn/xwzx/202510/t20251030_56934.html" target="_blank" rel="noopener">梦舟、揽月、望宇、探索</a></div><div class="mono">WENYUE / EDUCATIONAL SIMULATION<br>OFFLINE CINEMATIC EDITION · 27 SCENES</div></footer>
+</div>
+<dialog id="modal"><button class="close" id="closeModal" aria-label="关闭">✕</button><div id="modalBody"></div></dialog><div class="toast" id="toast" hidden></div>
+<script src="js/stages.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/app.js"></script></body></html>
